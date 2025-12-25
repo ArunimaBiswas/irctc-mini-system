@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+
+# Django
+db.sqlite3
+*.log
+staticfiles/
+
+# Virtual env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Node / Frontend (if any)
+node_modules/
+
+# MongoDB dumps
+*.bson
+*.metadata.json
